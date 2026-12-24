@@ -1,6 +1,6 @@
 # VPN EVALUATION FRAMEWORK
 
-**Last Reviewed:** November 30, 2026
+**Last Reviewed:** December 24, 2026
 
 > **Maintainer's Note:**
 > Most VPN recommendations are affiliate marketing disguised as objective advice, perpetuating the false premise that VPNs provide "anonymity." They do not. A VPN merely shifts trust from your ISP to the provider. This framework is designed for security researchers and high-risk users who require verifiable evidence of architectural and legal integrity, discarding all marketing fluff.
@@ -43,9 +43,11 @@ Providers must empirically prove they cannot betray the user under legal or phys
 - **Assessment:** The gold standard for verifiable no-logs architecture. It is logistically impossible for the provider to tie an account to a real-world identity.
 
 2. **Windscribe**
-- **Verification Event:** Early 2024 Dutch Server Seizure & April 2025 Greek Court Dismissal. Dutch authorities physically seized a server without a warrant, finding only a stock OS due to RAM-only architecture. Subsequently, a Greek court dismissed criminal charges against Windscribe's co-founder because the demanded user data did not exist.
+- **Verification Events:** 
+  - *Early 2024 Dutch Server Seizure & April 2025 Greek Court Dismissal:* Dutch authorities physically seized a server without a warrant, finding only a stock OS due to RAM-only architecture. Subsequently, a Greek court dismissed criminal charges against Windscribe's co-founder because the demanded user data did not exist.
+  - *December 2026 Jurisdictional Relocation:* Following the royal assent of Canada's Bill C-22 (Lawful Access Act) on December 16, 2026—which grants the government powers to mandate up to 6 months of metadata retention and impose gag orders—Windscribe announced it is relocating its headquarters out of Canada to avoid being forced to log user data.
 - **Architecture:** 100% RAM-only servers. Fully open-source clients.
-- **Assessment:** Elite, battle-tested privacy architecture. Requires an email for account recovery (a minor anonymity trade-off), but its technical and legal precedents prove it withstands state-level pressure.
+- **Assessment:** Elite, battle-tested privacy architecture. The proactive decision to abandon its home jurisdiction rather than risk compromising its no-logs policy under new surveillance laws strongly reinforces its commitment to user privacy. Requires an email for account recovery (a minor anonymity trade-off), but its technical and legal precedents prove it withstands state-level pressure.
 
 3. **Proton VPN**
 - **Verification Event:** 2022 Swiss Legal Proceeding. Swiss authorities compelled Proton to log *forward-looking* connection timestamps for a specific account, as historical data did not exist. Proton complied with the narrow mandate (providing zero browsing activity) and subsequently re-architected systems to eliminate even this residual metadata.
